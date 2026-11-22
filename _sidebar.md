@@ -33,6 +33,7 @@
   * [**自动记账 (HarmonyOS Next)**](doc/pro/auto-bill-ohos.md)
   * [**AI 智能记账**](doc/pro/ai-bill.md)
   * [**一句话记账/语音记账**](doc/pro/sentence-bill.md)
+  * [**本地 MCP**](doc/pro/local-mcp.md)
   * [**主题样式**](doc/pro/theme.md)
   * [**周期事件**](doc/pro/period-event.md)
   * [**分期事件**](doc/pro/installment-event.md)
